@@ -1,0 +1,11 @@
+# TarifAdi;Kategori(0=Corba,1=Ana,2=Yan);Malzeme1=Gram1;Malzeme2=Gram2;...
+Domates Corbasi;0;Domates=600
+Yogurt Corbasi;0;Yogurt=400
+Mercimek Corbasi;0;Mercimek=400;Zeytinyagi=50
+Kremali Corba;0;BozukKrema=200
+Domatesli Tavuk;1;Domates=500;Tavuk=400
+Izgara Tavuk;1;Tavuk=300;Zeytinyagi=50
+Nohut Yahnisi;1;Nohut=400;Sogan=100
+Patates Garnitur;2;Patates=200;Zeytinyagi=50
+Pirinc Pilavi;2;Pirinc=300;Zeytinyagi=50
+Soganli Salata;2;Sogan=150

@@ -1,0 +1,13 @@
+# CLion / JetBrains IDE
+.idea/
+
+# CMake build directories
+cmake-build-*/
+build/
+
+# Derlenen ikili ve nesne dosyalari
+*.exe
+*.out
+*.o
+*.obj
+*.pdb

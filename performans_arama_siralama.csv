@@ -1,0 +1,36 @@
+AltProblem;StokSayisi;Algoritma;SorguSayisi;Tekrar;OrtalamaSure_ms;OrtalamaKarsilastirma;TahminiEkBellek_Byte
+Hazirlik;100;IsimIndeksi_MergeSort;0;1;0.011200;540;400
+Hazirlik;100;HashTablosu_Olusturma;0;1;0.001800;14;1024
+Arama;100;Linear Search;1000;20;0.335105;61110;0
+Arama;100;Binary Search;1000;200;0.043614;6023;400
+Arama;100;Hashing;1000;200;0.015888;1268;1024
+Siralama;100;Merge Sort;0;50;0.002930;536;400
+Siralama;100;Quick Sort;0;50;0.004590;1202;256
+Hazirlik;1000;IsimIndeksi_MergeSort;0;1;0.162800;8698;4000
+Hazirlik;1000;HashTablosu_Olusturma;0;1;0.013900;355;8192
+Arama;1000;Linear Search;1000;20;2.665660;608023;0
+Arama;1000;Binary Search;1000;200;0.068733;9117;4000
+Arama;1000;Hashing;1000;200;0.015143;1495;8192
+Siralama;1000;Merge Sort;0;50;0.097032;8687;4000
+Siralama;1000;Quick Sort;0;50;0.173130;14949;448
+Hazirlik;5000;IsimIndeksi_MergeSort;0;1;0.892700;55212;20000
+Hazirlik;5000;HashTablosu_Olusturma;0;1;0.112500;1193;65536
+Arama;5000;Linear Search;1000;5;14.153960;2945333;0
+Arama;5000;Binary Search;1000;200;0.097793;11691;20000
+Arama;5000;Hashing;1000;200;0.013122;1233;65536
+Siralama;5000;Merge Sort;0;10;0.703110;55182;20000
+Siralama;5000;Quick Sort;0;10;1.152210;94062;512
+Hazirlik;10000;IsimIndeksi_MergeSort;0;1;1.734900;120496;40000
+Hazirlik;10000;HashTablosu_Olusturma;0;1;0.188700;1806;131072
+Arama;10000;Linear Search;1000;5;23.047100;5999388;0
+Arama;10000;Binary Search;1000;200;0.118880;12712;40000
+Arama;10000;Hashing;1000;200;0.013967;1228;131072
+Siralama;10000;Merge Sort;0;10;1.605590;120364;40000
+Siralama;10000;Quick Sort;0;10;2.634590;200832;576
+Hazirlik;50000;IsimIndeksi_MergeSort;0;1;11.248600;718140;200000
+Hazirlik;50000;HashTablosu_Olusturma;0;1;0.970100;17199;524288
+Arama;50000;Linear Search;1000;2;136.734100;30126336;0
+Arama;50000;Binary Search;1000;200;0.167534;14944;200000
+Arama;50000;Hashing;1000;200;0.018351;1406;524288
+Siralama;50000;Merge Sort;0;5;10.372560;718248;200000
+Siralama;50000;Quick Sort;0;5;15.890440;1081425;704

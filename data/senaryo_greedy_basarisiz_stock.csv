@@ -1,0 +1,5 @@
+# Senaryo: Greedy yerel secimi nedeniyle ana yemek stogunu tuketir ve menu bulamaz;
+# Backtracking ve Branch and Bound gecerli optimal menuyu bulur.
+Kiyma;500;1;4000
+Mercimek;800;2;1000
+Pirinc;600;1;1500

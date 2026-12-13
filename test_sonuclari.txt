@@ -1,0 +1,25 @@
+BMT317 - AKILLI LOKANTA MENÜ OPTİMİZASYON SİSTEMİ
+OTOMATİK DOĞRULUK TEST SONUÇLARI (8 ALGORİTMALI YAPI)
+====================================================================
+[T01] BAŞARILI | Örnek lokanta CSV (Greedy vs Kesin)         | Greedy=14.00 TL, Optimal(BT=BB=BF)=17.00 TL
+[T02] BAŞARILI | Ortak malzeme stok çakışması engeli      | 600g+500g > 900g ortak stok ihlali engellendi
+[T03] BAŞARILI | Süresi geçmiş malzeme elemesi             | days_left=-1 olan Sutlu Corba elendi
+[T04] BAŞARILI | Olmayan malzeme gerektiren tarif elemesi     | Hash eşleşmeyen tarif geçersiz sayıldı
+[T05] BAŞARILI | Greedy alt-optimal tuzağı (14 vs 17 TL)    | Greedy=14.00 TL, Optimal=17.00 TL (sapma=17.65%)
+[T06] BAŞARILI | Greedy başarısız iken kesin yöntem bulur | Greedy menü bulamadı; BT ve B&B geçerli optimal buldu
+[T07] BAŞARILI | Hiç geçerli menü olmaması (found=0)      | Eksik kategori durumunda tüm yöntemler found=0 döndü
+[T08] BAŞARILI | Geçerli 0 TL menü vs menü yok ayrımı    | found=1, score=0 TL ve sıfıra bölme koruması doğrulandı
+[T09] BAŞARILI | Öncelik eşiği değişimi (0, 2, 5 gün)   | Eşik 0->10 TL, Eşik 2->20 TL, Eşik 5->30 TL
+[T10] BAŞARILI | Aynı tarifte tekrarlı malzeme birleştirme | 300g+300g=600g birleştirilip 500g stokla elendi
+[T11] BAŞARILI | Orijinal stok dizisinin korunması           | Sıralama ve optimizasyon sonrası stoklar değişmedi
+[T12] BAŞARILI | Tamsayı puanlama (int64) hassasiyeti        | Kayan nokta yuvarlama hatası olmadan tam eşleşme
+[T13] BAŞARILI | Tam sınır stok tüketimi (== vs >)         | 1000g==1000g geçerli, 1000g>999g reddedildi
+[T14] BAŞARILI | Linear Search doğruluğu (500+3 sorgu)      | Tüm mevcut ve bulunmayan sorgular doğru
+[T15] BAŞARILI | Binary Search doğruluğu (500+3 sorgu)      | Linear Search ile %100 aynı indeksler
+[T16] BAŞARILI | Hashing doğruluğu ve sondalama testi       | Tüm 500 anahtar ve çakışmalar doğru çözüldü
+[T17] BAŞARILI | Merge Sort doğruluğu (1000 kayıt)         | days_left artan + isim artan tam doğrulandı
+[T18] BAŞARILI | Quick Sort doğruluğu ve Merge eşitliği   | Quick Sort sıralı ve Merge Sort ile birebir aynı
+[T19] BAŞARILI | Kesin yöntemler çapraz doğrulaması       | 5 sentetik senaryoda BT == B&B == Kaba Kuvvet
+[T20] BAŞARILI | CSV doğrulama ve hatalı satır güvenliği | Yorum/mükerrer/bozuk satırlar güvenle atlandı
+====================================================================
+ÖZET: 20 / 20 test BAŞARILI.
